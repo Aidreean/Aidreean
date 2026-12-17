@@ -1,39 +1,42 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=160&text=%3E_%20Adri%C3%A0&fontSize=55&fontColor=22c55e" width="100%" alt="Adrià" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:4c1d95,100:8b5cf6&height=180&text=Adri%C3%A0&fontSize=58&fontColor=ffffff" width="100%" alt="Adrià" />
+
+**Estudiant de CFGM de Sistemes Microinformàtics i Xarxes (SMXB2) a Pia Santana**
 
 </div>
 
-### `$ whoami`
-
-Estudiant de **CFGM de Sistemes Microinformàtics i Xarxes (SMXB2)** a Pia Santana.
+## Sobre mi
 
 M'apassiona la informàtica, especialment el món dels **sistemes**, les **xarxes**, **Linux** i la **ciberseguretat**. Sempre estic buscant aprendre alguna cosa nova i millorar les meves habilitats tècniques.
 
-### `$ ls ./eines`
+## Tecnologies i eines
 
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=22c55e)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-0d1117?style=flat-square&logo=ubuntu&logoColor=22c55e)
-![Debian](https://img.shields.io/badge/Debian-0d1117?style=flat-square&logo=debian&logoColor=22c55e)
-![Windows](https://img.shields.io/badge/Windows-0d1117?style=flat-square)
-![Bash](https://img.shields.io/badge/Bash-0d1117?style=flat-square&logo=gnubash&logoColor=22c55e)
-![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=22c55e)
-![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=22c55e)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-0d1117?style=flat-square&logo=virtualbox&logoColor=22c55e)
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-0d1117?style=flat-square&logo=cisco&logoColor=22c55e)
-![Wireshark](https://img.shields.io/badge/Wireshark-0d1117?style=flat-square&logo=wireshark&logoColor=22c55e)
+<div align="center">
 
-### `$ ps aux`
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,windows,bash,git,github" alt="Linux, Ubuntu, Debian, Windows, Bash, Git, GitHub" />
+
+![VirtualBox](https://img.shields.io/badge/VirtualBox-6d28d9?style=for-the-badge&logo=virtualbox&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-6d28d9?style=for-the-badge&logo=cisco&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-6d28d9?style=for-the-badge&logo=wireshark&logoColor=white)
+
+</div>
+
+## Actualment
 
 - Aprenent administració de sistemes
 - Millorant coneixements de Linux
 - Practicant configuració de xarxes
 - Desenvolupant projectes personals
 
-### `$ cat objectiu.txt`
+## Objectiu
 
 Continuar creixent en el món de la informàtica i convertir la meva passió en una professió: ser un professional IT.
 
 ---
 
-`$ echo "Sempre hi ha alguna cosa nova per aprendre."`
+<div align="center">
+
+*Sempre hi ha alguna cosa nova per aprendre.*
+
+</div>
