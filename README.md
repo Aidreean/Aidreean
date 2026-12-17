@@ -1,81 +1,64 @@
 <div align="center">
 
-# 👨‍💻 Adria
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:334155&height=200&section=header&text=Adria&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Sistemes%20%C2%B7%20Xarxes%20%C2%B7%20Linux%20%C2%B7%20Ciberseguretat&descSize=18&descAlignY=57" width="100%" alt="Adria · Sistemes, Xarxes, Linux i Ciberseguretat" />
 
-### Estudiant de CFGM SMXB2
+**Estudiant de CFGM de Sistemes Microinformàtics i Xarxes (SMXB2) a Pia Santana**
 
----
-
-## 🎓 Formació
-
-![CFGM](https://img.shields.io/badge/CFGM-Sistemes_Microinform%C3%A0tics_i_Xarxes-blueviolet?style=for-the-badge)
-![Curs](https://img.shields.io/badge/Grup-SMXB2-informational?style=for-the-badge)
-
-*📍 Pia Santana, on estudio actualment*
-
-📚 CFGM de Sistemes Microinformàtics i Xarxes (SMXB2)
+</div>
 
 ---
 
-## 👋 Hola!
+## Sobre mi
 
-Sóc **Adria**, estudiant de **CFGM de Sistemes Microinformàtics i Xarxes (SMXB2)**.
+M'apassiona la informàtica, especialment el món dels **sistemes**, les **xarxes**, **Linux** i la **ciberseguretat**. Sempre estic buscant aprendre alguna cosa nova i millorar les meves habilitats tècniques.
 
-M'apassiona la informàtica, especialment el món dels **sistemes**, les **xarxes**, **Linux** i la **ciberseguretat**.<br>
-Sempre estic buscant aprendre alguna cosa nova i millorar les meves habilitats tècniques.
+## Formació
 
----
+**CFGM de Sistemes Microinformàtics i Xarxes**  
+Pia Santana · Grup SMXB2
 
-## 🛠️ Tecnologies i eines
+## Tecnologies i eines
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+<div align="center">
 
----
+**Sistemes operatius**
 
-## 🚀 Actualment
+![Linux](https://img.shields.io/badge/Linux-1e293b?style=for-the-badge&logo=linux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-1e293b?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-1e293b?style=for-the-badge&logo=debian&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-1e293b?style=for-the-badge)
 
-![Administració](https://img.shields.io/badge/Aprenent-Administraci%C3%B3_de_sistemes-success?style=flat-square)
-![Linux](https://img.shields.io/badge/Millorant-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Xarxes](https://img.shields.io/badge/Practicant-Xarxes-00A98F?style=flat-square)
-![Projectes](https://img.shields.io/badge/Desenvolupant-Projectes_personals-orange?style=flat-square)
+**Desenvolupament i virtualització**
 
-Aprenent administració de sistemes<br>
-Millorant coneixements de Linux<br>
-Practicant configuració de xarxes<br>
-Desenvolupant projectes personals
+![Bash](https://img.shields.io/badge/Bash-1e293b?style=for-the-badge&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-1e293b?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-1e293b?style=for-the-badge&logo=github&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-1e293b?style=for-the-badge&logo=virtualbox&logoColor=white)
 
----
+**Xarxes**
 
-## 🎯 Objectiu
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1e293b?style=for-the-badge&logo=cisco&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1e293b?style=for-the-badge&logo=wireshark&logoColor=white)
 
-Continuar creixent en el món de la informàtica i convertir la meva passió en una professió.
+</div>
 
-![Objectiu](https://img.shields.io/badge/Objectiu-Professional_IT-brightgreen?style=for-the-badge)
+## Actualment
 
----
+- Aprenent administració de sistemes
+- Millorant coneixements de Linux
+- Practicant configuració de xarxes
+- Desenvolupant projectes personals
 
-## 📬 Contacte
+## Objectiu
 
-[![Correu](https://img.shields.io/badge/Correu-nugmeaa81%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nugmeaa81@gmail.com)
-[![Telèfon](https://img.shields.io/badge/Tel%C3%A8fon-631_17_28_59-success?style=for-the-badge&logo=googlephone&logoColor=white)](tel:+34631172859)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Enviar_missatge-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/34631172859)
-
-📧 **Correu:** nugmeaa81@gmail.com<br>
-📱 **Telèfon:** 631 17 28 59
+Continuar creixent en el món de la informàtica i convertir la meva passió en una professió: ser un professional IT.
 
 ---
 
-### ✨ "Sempre hi ha alguna cosa nova per aprendre."
+<div align="center">
 
-![Learning](https://img.shields.io/badge/Sempre-Aprenent-ff69b4?style=for-the-badge)
+*Sempre hi ha alguna cosa nova per aprendre.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:334155&height=110&section=footer" width="100%" alt="" />
 
 </div>
