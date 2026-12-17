@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:334155&height=200&section=header&text=Adria&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Sistemes%20%C2%B7%20Xarxes%20%C2%B7%20Linux%20%C2%B7%20Ciberseguretat&descSize=18&descAlignY=57" width="100%" alt="Adria · Sistemes, Xarxes, Linux i Ciberseguretat" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:334155&height=200&section=header&text=Adri%C3%A0&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Sistemes%20%C2%B7%20Xarxes%20%C2%B7%20Linux%20%C2%B7%20Ciberseguretat&descSize=18&descAlignY=57" width="100%" alt="Adrià · Sistemes, Xarxes, Linux i Ciberseguretat" />
 
 **Estudiant de CFGM de Sistemes Microinformàtics i Xarxes (SMXB2) a Pia Santana**
 
